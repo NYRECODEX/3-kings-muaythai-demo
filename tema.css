@@ -1,0 +1,8 @@
+:root{
+--bg:#10160c;--bgr:16 22 12;--bg2:#1f2a17;--ink:#f8fbef;--mute:#b9c6a9;--line:#3b4d2d;
+--p:#8be03a;--onp:#10160c;--a:#ff9d3b;--ona:#10160c;--r:8px;
+--disp:'Grenze Gotisch',Georgia,serif;--body:Rubik,Arial,sans-serif;--dw:900;--ds:normal;--dc:none;--dt:0;
+--h1:clamp(4.9rem,26vw,15rem);--h1b:clamp(3.9rem,20.5vw,12rem);--h1l:.78;--h2:clamp(2.7rem,7vw,5rem);--h1d:min(15vw,24vh,14rem);--h1bd:min(12vw,19vh,11rem);
+--pos:55% 40%;--posm:55% 40%;--foto:none;
+}
+.week,.day-tabs{--days:6}
